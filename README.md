@@ -2,6 +2,8 @@
 
 Prototipo académico de triage psicológico para el proyecto final de Tecnologías de Lenguaje Natural.
 
+## Enlace al video: https://www.youtube.com/watch?v=ULDuVuzDdsQ
+
 ## Estructura
 
 ```text
