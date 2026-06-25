@@ -1,0 +1,9 @@
+kagglehub
+sentence-transformers
+scikit-learn
+pandas
+numpy
+matplotlib
+joblib
+tqdm
+gradio
