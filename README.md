@@ -1,6 +1,6 @@
 # PsyTriage IA
 
-Prototipo académico de triage psicológico de primer nivel para el proyecto final de Tecnologías de Lenguaje Natural.
+Prototipo académico de triage psicológico para el proyecto final de Tecnologías de Lenguaje Natural.
 
 ## Estructura
 
